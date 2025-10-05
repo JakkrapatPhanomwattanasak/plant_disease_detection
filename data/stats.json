@@ -1,0 +1,18 @@
+{
+  "total": 1,
+  "by_class": {
+    "Tomato___Late_blight": 1
+  },
+  "by_province": {
+    "กรุงเทพมหานคร": 1
+  },
+  "recent": [
+    {
+      "timestamp": "2025-10-06 04:26:09",
+      "province": "กรุงเทพมหานคร",
+      "pred_class": "Tomato___Late_blight",
+      "confidence": "69.86%",
+      "filename": "20251006_042609_ef80fa2f-c46a-429d-a78a-b873bf6b27f9___RS_Late.B 6458.JPG"
+    }
+  ]
+}
